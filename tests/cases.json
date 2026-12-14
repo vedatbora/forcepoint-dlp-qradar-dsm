@@ -1,0 +1,214 @@
+[
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|100|DLP Syslog|2| act=Permitted duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint HTTPS analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1000",
+    "event_id": "Permitted",
+    "event_category": "Endpoint HTTPS"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|101|DLP Syslog|2| act=Permitted duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Forcepoint Content Gateway Server on gateway.example.org-HTTPS analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1001",
+    "event_id": "Permitted",
+    "event_category": "Content Gateway HTTPS"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|102|DLP Syslog|2| act=Permitted duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint Removable Media analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1002",
+    "event_id": "Permitted",
+    "event_category": "Endpoint Removable Media"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|103|DLP Syslog|2| act=Permitted duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=SMTP analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1003",
+    "event_id": "Permitted",
+    "event_category": "SMTP"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|104|DLP Syslog|2| act=Permitted duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint Applications analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1004",
+    "event_id": "Permitted",
+    "event_category": "Endpoint Applications"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|105|DLP Syslog|2| act=Permitted duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint Email analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1005",
+    "event_id": "Permitted",
+    "event_category": "Endpoint Email"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|106|DLP Syslog|2| act=Permitted duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint Printing analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1006",
+    "event_id": "Permitted",
+    "event_category": "Endpoint Printing"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|107|DLP Syslog|2| act=Permitted duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint Web analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1007",
+    "event_id": "Permitted",
+    "event_category": "Endpoint Web"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|108|DLP Syslog|2| act=Permitted duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint LAN analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1008",
+    "event_id": "Permitted",
+    "event_category": "Endpoint LAN"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|109|DLP Syslog|2| act=Permitted duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Future Channel analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1009",
+    "event_id": "Permitted",
+    "event_category": "Other Channel"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|110|DLP Syslog|2| act=Blocked duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint HTTPS analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1010",
+    "event_id": "Blocked",
+    "event_category": "Endpoint HTTPS"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|111|DLP Syslog|2| act=Blocked duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Forcepoint Content Gateway Server on gateway.example.org-HTTPS analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1011",
+    "event_id": "Blocked",
+    "event_category": "Content Gateway HTTPS"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|112|DLP Syslog|2| act=Blocked duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint Removable Media analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1012",
+    "event_id": "Blocked",
+    "event_category": "Endpoint Removable Media"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|113|DLP Syslog|2| act=Blocked duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=SMTP analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1013",
+    "event_id": "Blocked",
+    "event_category": "SMTP"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|114|DLP Syslog|2| act=Blocked duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint Applications analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1014",
+    "event_id": "Blocked",
+    "event_category": "Endpoint Applications"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|115|DLP Syslog|2| act=Blocked duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint Email analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1015",
+    "event_id": "Blocked",
+    "event_category": "Endpoint Email"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|116|DLP Syslog|2| act=Blocked duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint Printing analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1016",
+    "event_id": "Blocked",
+    "event_category": "Endpoint Printing"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|117|DLP Syslog|2| act=Blocked duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint Web analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1017",
+    "event_id": "Blocked",
+    "event_category": "Endpoint Web"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|118|DLP Syslog|2| act=Blocked duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint LAN analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1018",
+    "event_id": "Blocked",
+    "event_category": "Endpoint LAN"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|119|DLP Syslog|2| act=Blocked duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Future Channel analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1019",
+    "event_id": "Blocked",
+    "event_category": "Other Channel"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|120|DLP Syslog|2| act=Permitted, Monitor Mode duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint HTTPS analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1020",
+    "event_id": "Permitted, Monitor Mode",
+    "event_category": "Endpoint HTTPS"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|121|DLP Syslog|2| act=Permitted, Monitor Mode duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Forcepoint Content Gateway Server on gateway.example.org-HTTPS analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1021",
+    "event_id": "Permitted, Monitor Mode",
+    "event_category": "Content Gateway HTTPS"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|122|DLP Syslog|2| act=Permitted, Monitor Mode duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint Removable Media analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1022",
+    "event_id": "Permitted, Monitor Mode",
+    "event_category": "Endpoint Removable Media"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|123|DLP Syslog|2| act=Permitted, Monitor Mode duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=SMTP analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1023",
+    "event_id": "Permitted, Monitor Mode",
+    "event_category": "SMTP"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|124|DLP Syslog|2| act=Permitted, Monitor Mode duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint Applications analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1024",
+    "event_id": "Permitted, Monitor Mode",
+    "event_category": "Endpoint Applications"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|125|DLP Syslog|2| act=Permitted, Monitor Mode duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint Email analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1025",
+    "event_id": "Permitted, Monitor Mode",
+    "event_category": "Endpoint Email"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|126|DLP Syslog|2| act=Permitted, Monitor Mode duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint Printing analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1026",
+    "event_id": "Permitted, Monitor Mode",
+    "event_category": "Endpoint Printing"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|127|DLP Syslog|2| act=Permitted, Monitor Mode duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint Web analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1027",
+    "event_id": "Permitted, Monitor Mode",
+    "event_category": "Endpoint Web"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|128|DLP Syslog|2| act=Permitted, Monitor Mode duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint LAN analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1028",
+    "event_id": "Permitted, Monitor Mode",
+    "event_category": "Endpoint LAN"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|129|DLP Syslog|2| act=Permitted, Monitor Mode duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Future Channel analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1029",
+    "event_id": "Permitted, Monitor Mode",
+    "event_category": "Other Channel"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|130|DLP Syslog|2| act=Future Action duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint HTTPS analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1030",
+    "event_id": "Other Action",
+    "event_category": "Endpoint HTTPS"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|131|DLP Syslog|2| act=Future Action duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Forcepoint Content Gateway Server on gateway.example.org-HTTPS analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1031",
+    "event_id": "Other Action",
+    "event_category": "Content Gateway HTTPS"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|132|DLP Syslog|2| act=Future Action duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint Removable Media analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1032",
+    "event_id": "Other Action",
+    "event_category": "Endpoint Removable Media"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|133|DLP Syslog|2| act=Future Action duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=SMTP analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1033",
+    "event_id": "Other Action",
+    "event_category": "SMTP"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|134|DLP Syslog|2| act=Future Action duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint Applications analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1034",
+    "event_id": "Other Action",
+    "event_category": "Endpoint Applications"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|135|DLP Syslog|2| act=Future Action duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint Email analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1035",
+    "event_id": "Other Action",
+    "event_category": "Endpoint Email"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|136|DLP Syslog|2| act=Future Action duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint Printing analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1036",
+    "event_id": "Other Action",
+    "event_category": "Endpoint Printing"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|137|DLP Syslog|2| act=Future Action duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint Web analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1037",
+    "event_id": "Other Action",
+    "event_category": "Endpoint Web"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|138|DLP Syslog|2| act=Future Action duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint LAN analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1038",
+    "event_id": "Other Action",
+    "event_category": "Endpoint LAN"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|139|DLP Syslog|2| act=Future Action duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Future Channel analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=192.0.2.10 severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1039",
+    "event_id": "Other Action",
+    "event_category": "Other Channel"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|141|DLP Syslog|2| act=Blocked duser=example.org fname=first.txt - 1 KB; second.pdf - 2 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint Email analyzedBy=Policy Engine analyzer.example.org loginName=EXAMPLE\\\\demo sourceIp=N/A severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1041",
+    "event_id": "Blocked",
+    "event_category": "Endpoint Email",
+    "special": "multi"
+  },
+  {
+    "payload": "CEF:0|Forcepoint|Forcepoint DLP|10.4.0|142|DLP Syslog|2| act=Permitted duser=example.org fname=example.txt - 4,54 MB msg=Example suser=Example User cat=Example Policy A; Example Policy B sourceServiceName=Endpoint HTTPS analyzedBy=Policy Engine analyzer.example.org loginName=N/A sourceIp=N/A severityType=LOW sourceHost=host.example.org productVersion=8.0 maxMatches=1 timeStamp=2025-01-01 12:00:00.000 destinationHosts=example.org eventId=1042",
+    "event_id": "Permitted",
+    "event_category": "Endpoint HTTPS",
+    "special": "missing"
+  }
+]

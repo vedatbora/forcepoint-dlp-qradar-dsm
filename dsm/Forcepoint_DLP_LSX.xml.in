@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:device-extension xmlns:ns0="event_parsing/device_extension">
+  <pattern id="EventName-Pattern-1" type="JavaPattern" use-default-pattern="true">CEF:0\|Forcepoint\|Forcepoint DLP\|[^|\r\n]+\|[^|\r\n]+\|DLP Syslog\|\d+\|[ \t]*act=(Permitted, Monitor Mode|Permitted|Blocked)(?=[ \t]+duser=)</pattern>
+  <pattern id="EventName-Pattern-2" type="JavaPattern" use-default-pattern="true">CEF:0\|Forcepoint\|Forcepoint DLP\|[^|\r\n]+\|[^|\r\n]+\|DLP Syslog\|\d+\|(?![ \t]*act=(?:Permitted, Monitor Mode|Permitted|Blocked)(?=[ \t]+duser=))</pattern>
+  <pattern id="EventCategory-Pattern-1" type="JavaPattern" use-default-pattern="true">CEF:0\|Forcepoint\|Forcepoint DLP\|[^|\r\n]+\|[^|\r\n]+\|DLP Syslog\|\d+\|[^\r\n]*?[ \t]sourceServiceName=(Endpoint HTTPS|Endpoint Removable Media|SMTP|Endpoint Applications|Endpoint Email|Endpoint Printing|Endpoint Web|Endpoint LAN)(?=[ \t]+analyzedBy=)</pattern>
+  <pattern id="EventCategory-Pattern-2" type="JavaPattern" use-default-pattern="true">CEF:0\|Forcepoint\|Forcepoint DLP\|[^|\r\n]+\|[^|\r\n]+\|DLP Syslog\|\d+\|[^\r\n]*?[ \t]sourceServiceName=Forcepoint Content Gateway Server on [^\r\n]+?-HTTPS(?=[ \t]+analyzedBy=)</pattern>
+  <pattern id="EventCategory-Pattern-3" type="JavaPattern" use-default-pattern="true">CEF:0\|Forcepoint\|Forcepoint DLP\|[^|\r\n]+\|[^|\r\n]+\|DLP Syslog\|\d+\|(?![^\r\n]*?[ \t]sourceServiceName=(?:Endpoint HTTPS|Endpoint Removable Media|SMTP|Endpoint Applications|Endpoint Email|Endpoint Printing|Endpoint Web|Endpoint LAN|Forcepoint Content Gateway Server on [^\r\n]+?-HTTPS)(?=[ \t]+analyzedBy=))</pattern>
+  <pattern id="UserName-Pattern-1" type="JavaPattern" use-default-pattern="true">(?&lt;!\\)[ \t]loginName=(?!(?:N/A|-)(?=[ \t]+sourceIp=))(?:(?:(?![ \t]+sourceIp=)[^\\\r\n])+?\\+)?((?:(?![ \t]+sourceIp=)[^\\\r\n])+?)(?=[ \t]+sourceIp=)</pattern>
+  <pattern id="SourceIp-Pattern-1" type="JavaPattern" use-default-pattern="true">(?&lt;!\\)[ \t]sourceIp=((?:25[0-5]|2[0-4]\d|1\d{2}|[1-9]?\d)(?:\.(?:25[0-5]|2[0-4]\d|1\d{2}|[1-9]?\d)){3})(?=[ \t]+severityType=)</pattern>
+  <pattern id="AllEvents" type="JavaPattern">(.*?)</pattern>
+  <match-group device-type-id-override="__DSM_ID__" order="1">
+    <matcher capture-group="\1" enable-substitutions="true" field="EventName" order="1" pattern-id="EventName-Pattern-1" />
+    <matcher capture-group="Other Action" enable-substitutions="true" field="EventName" order="2" pattern-id="EventName-Pattern-2" />
+    <matcher capture-group="\1" enable-substitutions="true" field="EventCategory" order="1" pattern-id="EventCategory-Pattern-1" />
+    <matcher capture-group="Content Gateway HTTPS" enable-substitutions="true" field="EventCategory" order="2" pattern-id="EventCategory-Pattern-2" />
+    <matcher capture-group="Other Channel" enable-substitutions="true" field="EventCategory" order="3" pattern-id="EventCategory-Pattern-3" />
+    <matcher capture-group="\1" enable-substitutions="true" field="UserName" order="1" pattern-id="UserName-Pattern-1" />
+    <matcher capture-group="\1" enable-substitutions="true" field="SourceIp" order="1" pattern-id="SourceIp-Pattern-1" />
+    <event-match-multiple force-qidmap-lookup-on-fixup="true" pattern-id="AllEvents" send-identity="UseDSMResults" />
+  </match-group>
+</ns0:device-extension>

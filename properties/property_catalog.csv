@@ -1,0 +1,30 @@
+name,type,regex,capture_group,description
+FP DLP Action,string,CEF:0\|Forcepoint\|Forcepoint DLP\|[^|\r\n]+\|[^|\r\n]+\|DLP Syslog\|\d+\|[ \t]*act=([^\r\n]*?)(?=[ \t]+duser=),1,Forcepoint DLP CEF extraction.
+FP DLP Destination User,string,(?<!\\)[ \t]duser=([^\r\n]*?)(?=[ \t]+fname=),1,Forcepoint DLP CEF extraction.
+FP DLP Attachments Raw,string,(?<!\\)[ \t]fname=([^\r\n]*?)(?=[ \t]+msg=),1,"Complete fname field, including all attachments and displayed sizes."
+FP DLP Message,string,(?<!\\)[ \t]msg=([^\r\n]*?)(?=[ \t]+suser=),1,Forcepoint DLP CEF extraction.
+FP DLP Source User,string,(?<!\\)[ \t]suser=([^\r\n]*?)(?=[ \t]+cat=),1,Forcepoint DLP CEF extraction.
+FP DLP Policy Name,string,(?<!\\)[ \t]cat=([^\r\n]*?)(?=[ \t]+sourceServiceName=),1,CEF cat is vendor policyCategories; Full semicolon-delimited list retained; verify names in DLP console.
+FP DLP Raw Channel,string,(?<!\\)[ \t]sourceServiceName=([^\r\n]*?)(?=[ \t]+analyzedBy=),1,Forcepoint DLP CEF extraction.
+FP DLP Analyzed By,string,(?<!\\)[ \t]analyzedBy=([^\r\n]*?)(?=[ \t]+loginName=),1,Forcepoint DLP CEF extraction.
+FP DLP Login Name,string,(?<!\\)[ \t]loginName=([^\r\n]*?)(?=[ \t]+sourceIp=),1,Forcepoint DLP CEF extraction.
+FP DLP Source IP Raw,string,(?<!\\)[ \t]sourceIp=([^\r\n]*?)(?=[ \t]+severityType=),1,Forcepoint DLP CEF extraction.
+FP DLP Severity Type,string,(?<!\\)[ \t]severityType=([^\r\n]*?)(?=[ \t]+sourceHost=),1,Forcepoint DLP CEF extraction.
+FP DLP Source Host,string,(?<!\\)[ \t]sourceHost=([^\r\n]*?)(?=[ \t]+productVersion=),1,Forcepoint DLP CEF extraction.
+FP DLP Product Version,string,(?<!\\)[ \t]productVersion=([^\r\n]*?)(?=[ \t]+maxMatches=),1,Forcepoint DLP CEF extraction.
+FP DLP Max Matches,numeric,(?<!\\)[ \t]maxMatches=(\d+)(?=[ \t]+timeStamp=),1,Forcepoint DLP CEF extraction.
+FP DLP Incident Timestamp,string,(?<!\\)[ \t]timeStamp=([^\r\n]*?)(?=[ \t]+destinationHosts=),1,Forcepoint DLP CEF extraction.
+FP DLP Destination Hosts,string,(?<!\\)[ \t]destinationHosts=([^\r\n]*?)(?=[ \t]+eventId=),1,Forcepoint DLP CEF extraction.
+FP DLP Event ID Raw,string,(?<!\\)[ \t]eventId=([^\r\n]*?)(?=[ \t]*$),1,Forcepoint DLP CEF extraction.
+FP DLP CEF Signature ID,string,CEF:0\|Forcepoint\|Forcepoint DLP\|[^|\r\n]+\|([^|\r\n]+)\|,1,Forcepoint DLP CEF extraction.
+FP DLP CEF Severity,numeric,CEF:0\|Forcepoint\|Forcepoint DLP\|[^|\r\n]+\|[^|\r\n]+\|DLP Syslog\|(\d+)\|,1,Forcepoint DLP CEF extraction.
+FP DLP File Name,string,"(?<!\\)[ \t]fname=(?!N/A(?=[ \t]+msg=)|-(?=[ \t]+msg=))((?:(?![ \t]+msg=)[^;\r\n])+?)(?:[ \t]+-[ \t]+[0-9]+(?:[.,][0-9]+)?[ \t]*(?:B|KB|MB|GB|TB))?(?=[ \t]+msg=)",1,Single attachment only; stripped display size. Multi-file values remain in Attachments Raw.
+FP DLP File Extension,string,"(?<!\\)[ \t]fname=(?!N/A(?=[ \t]+msg=)|-(?=[ \t]+msg=))(?:(?![ \t]+msg=)[^;\r\n])+?\.([A-Za-z0-9]{1,12})(?:[ \t]+-[ \t]+[0-9]+(?:[.,][0-9]+)?[ \t]*(?:B|KB|MB|GB|TB))?(?=[ \t]+msg=)",1,"Single attachment only; last suffix, case preserved."
+FP DLP File Size Value,string,"(?<!\\)[ \t]fname=(?!N/A(?=[ \t]+msg=)|-(?=[ \t]+msg=))(?:(?![ \t]+msg=)[^;\r\n])+?[ \t]+-[ \t]+([0-9]+(?:[.,][0-9]+)?)[ \t]*(?:B|KB|MB|GB|TB)(?=[ \t]+msg=)",1,"Single attachment only; displayed decimal comma/point preserved as text, not bytes."
+FP DLP File Size Unit,string,"(?<!\\)[ \t]fname=(?!N/A(?=[ \t]+msg=)|-(?=[ \t]+msg=))(?:(?![ \t]+msg=)[^;\r\n])+?[ \t]+-[ \t]+[0-9]+(?:[.,][0-9]+)?[ \t]*(B|KB|MB|GB|TB)(?=[ \t]+msg=)",1,Single attachment only; B/KB/MB/GB/TB; no unit conversion.
+FP DLP Username,string,(?<!\\)[ \t]loginName=(?!(?:N/A|-)(?=[ \t]+sourceIp=))(?:(?:(?![ \t]+sourceIp=)[^\\\r\n])+?\\+)?((?:(?![ \t]+sourceIp=)[^\\\r\n])+?)(?=[ \t]+sourceIp=),1,Account without domain prefix. N/A and - excluded; raw login retained.
+FP DLP Login Domain,string,(?<!\\)[ \t]loginName=((?:(?![ \t]+sourceIp=)[^\\\r\n])+?)\\+[^\\\r\n]+?(?=[ \t]+sourceIp=),1,Only domain-prefixed login values.
+FP DLP Destination Domain,string,"(?<!\\)[ \t]destinationHosts=((?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\.)+[A-Za-z][A-Za-z0-9-]{1,62})(?=[ \t]+eventId=)",1,"Single DNS hostname only. No URL, IP or list inference."
+FP DLP Header Product Version,string,CEF:0\|Forcepoint\|Forcepoint DLP\|([^|\r\n]+)\|,1,Header version; separate from extension productVersion.
+FP DLP Valid Source IPv4,string,(?<!\\)[ \t]sourceIp=((?:25[0-5]|2[0-4]\d|1\d{2}|[1-9]?\d)(?:\.(?:25[0-5]|2[0-4]\d|1\d{2}|[1-9]?\d)){3})(?=[ \t]+severityType=),1,Only real IPv4 text; no substitution for N/A.
+FP DLP AP Version,string,(?<!\\)[ \t]apVersion=([^\s]+)(?=[ \t]|$),1,Documented optional field; optional and not validated against actual events.

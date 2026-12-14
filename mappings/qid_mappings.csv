@@ -1,0 +1,41 @@
+event_id,event_category,name,description,severity
+Permitted,Endpoint HTTPS,FP DLP 10.4 - Endpoint HTTPS - Permitted,Forcepoint DLP incident: channel=Endpoint HTTPS; action=Permitted. Not proof of data exfiltration.,2
+Permitted,Content Gateway HTTPS,FP DLP 10.4 - Content Gateway HTTPS - Permitted,Forcepoint DLP incident: channel=Content Gateway HTTPS; action=Permitted. Not proof of data exfiltration.,2
+Permitted,Endpoint Removable Media,FP DLP 10.4 - Endpoint Removable Media - Permitted,Forcepoint DLP incident: channel=Endpoint Removable Media; action=Permitted. Not proof of data exfiltration.,2
+Permitted,SMTP,FP DLP 10.4 - SMTP - Permitted,Forcepoint DLP incident: channel=SMTP; action=Permitted. Not proof of data exfiltration.,2
+Permitted,Endpoint Applications,FP DLP 10.4 - Endpoint Applications - Permitted,Forcepoint DLP incident: channel=Endpoint Applications; action=Permitted. Not proof of data exfiltration.,2
+Permitted,Endpoint Email,FP DLP 10.4 - Endpoint Email - Permitted,Forcepoint DLP incident: channel=Endpoint Email; action=Permitted. Not proof of data exfiltration.,2
+Permitted,Endpoint Printing,FP DLP 10.4 - Endpoint Printing - Permitted,Forcepoint DLP incident: channel=Endpoint Printing; action=Permitted. Not proof of data exfiltration.,2
+Permitted,Endpoint Web,FP DLP 10.4 - Endpoint Web - Permitted,Forcepoint DLP incident: channel=Endpoint Web; action=Permitted. Not proof of data exfiltration.,2
+Permitted,Endpoint LAN,FP DLP 10.4 - Endpoint LAN - Permitted,Forcepoint DLP incident: channel=Endpoint LAN; action=Permitted. Not proof of data exfiltration.,2
+Permitted,Other Channel,FP DLP 10.4 - Other Channel - Permitted,Forcepoint DLP incident: channel=Other Channel; action=Permitted. Not proof of data exfiltration.,2
+Blocked,Endpoint HTTPS,FP DLP 10.4 - Endpoint HTTPS - Blocked,Forcepoint DLP incident: channel=Endpoint HTTPS; action=Blocked. Not proof of data exfiltration.,5
+Blocked,Content Gateway HTTPS,FP DLP 10.4 - Content Gateway HTTPS - Blocked,Forcepoint DLP incident: channel=Content Gateway HTTPS; action=Blocked. Not proof of data exfiltration.,5
+Blocked,Endpoint Removable Media,FP DLP 10.4 - Endpoint Removable Media - Blocked,Forcepoint DLP incident: channel=Endpoint Removable Media; action=Blocked. Not proof of data exfiltration.,5
+Blocked,SMTP,FP DLP 10.4 - SMTP - Blocked,Forcepoint DLP incident: channel=SMTP; action=Blocked. Not proof of data exfiltration.,5
+Blocked,Endpoint Applications,FP DLP 10.4 - Endpoint Applications - Blocked,Forcepoint DLP incident: channel=Endpoint Applications; action=Blocked. Not proof of data exfiltration.,5
+Blocked,Endpoint Email,FP DLP 10.4 - Endpoint Email - Blocked,Forcepoint DLP incident: channel=Endpoint Email; action=Blocked. Not proof of data exfiltration.,5
+Blocked,Endpoint Printing,FP DLP 10.4 - Endpoint Printing - Blocked,Forcepoint DLP incident: channel=Endpoint Printing; action=Blocked. Not proof of data exfiltration.,5
+Blocked,Endpoint Web,FP DLP 10.4 - Endpoint Web - Blocked,Forcepoint DLP incident: channel=Endpoint Web; action=Blocked. Not proof of data exfiltration.,5
+Blocked,Endpoint LAN,FP DLP 10.4 - Endpoint LAN - Blocked,Forcepoint DLP incident: channel=Endpoint LAN; action=Blocked. Not proof of data exfiltration.,5
+Blocked,Other Channel,FP DLP 10.4 - Other Channel - Blocked,Forcepoint DLP incident: channel=Other Channel; action=Blocked. Not proof of data exfiltration.,5
+"Permitted, Monitor Mode",Endpoint HTTPS,"FP DLP 10.4 - Endpoint HTTPS - Permitted, Monitor Mode","Forcepoint DLP incident: channel=Endpoint HTTPS; action=Permitted, Monitor Mode. Not proof of data exfiltration.",4
+"Permitted, Monitor Mode",Content Gateway HTTPS,"FP DLP 10.4 - Content Gateway HTTPS - Permitted, Monitor Mode","Forcepoint DLP incident: channel=Content Gateway HTTPS; action=Permitted, Monitor Mode. Not proof of data exfiltration.",4
+"Permitted, Monitor Mode",Endpoint Removable Media,"FP DLP 10.4 - Endpoint Removable Media - Permitted, Monitor Mode","Forcepoint DLP incident: channel=Endpoint Removable Media; action=Permitted, Monitor Mode. Not proof of data exfiltration.",4
+"Permitted, Monitor Mode",SMTP,"FP DLP 10.4 - SMTP - Permitted, Monitor Mode","Forcepoint DLP incident: channel=SMTP; action=Permitted, Monitor Mode. Not proof of data exfiltration.",4
+"Permitted, Monitor Mode",Endpoint Applications,"FP DLP 10.4 - Endpoint Applications - Permitted, Monitor Mode","Forcepoint DLP incident: channel=Endpoint Applications; action=Permitted, Monitor Mode. Not proof of data exfiltration.",4
+"Permitted, Monitor Mode",Endpoint Email,"FP DLP 10.4 - Endpoint Email - Permitted, Monitor Mode","Forcepoint DLP incident: channel=Endpoint Email; action=Permitted, Monitor Mode. Not proof of data exfiltration.",4
+"Permitted, Monitor Mode",Endpoint Printing,"FP DLP 10.4 - Endpoint Printing - Permitted, Monitor Mode","Forcepoint DLP incident: channel=Endpoint Printing; action=Permitted, Monitor Mode. Not proof of data exfiltration.",4
+"Permitted, Monitor Mode",Endpoint Web,"FP DLP 10.4 - Endpoint Web - Permitted, Monitor Mode","Forcepoint DLP incident: channel=Endpoint Web; action=Permitted, Monitor Mode. Not proof of data exfiltration.",4
+"Permitted, Monitor Mode",Endpoint LAN,"FP DLP 10.4 - Endpoint LAN - Permitted, Monitor Mode","Forcepoint DLP incident: channel=Endpoint LAN; action=Permitted, Monitor Mode. Not proof of data exfiltration.",4
+"Permitted, Monitor Mode",Other Channel,"FP DLP 10.4 - Other Channel - Permitted, Monitor Mode","Forcepoint DLP incident: channel=Other Channel; action=Permitted, Monitor Mode. Not proof of data exfiltration.",4
+Other Action,Endpoint HTTPS,FP DLP 10.4 - Endpoint HTTPS - Other Action,Forcepoint DLP incident: channel=Endpoint HTTPS; action=Other Action. Not proof of data exfiltration.,4
+Other Action,Content Gateway HTTPS,FP DLP 10.4 - Content Gateway HTTPS - Other Action,Forcepoint DLP incident: channel=Content Gateway HTTPS; action=Other Action. Not proof of data exfiltration.,4
+Other Action,Endpoint Removable Media,FP DLP 10.4 - Endpoint Removable Media - Other Action,Forcepoint DLP incident: channel=Endpoint Removable Media; action=Other Action. Not proof of data exfiltration.,4
+Other Action,SMTP,FP DLP 10.4 - SMTP - Other Action,Forcepoint DLP incident: channel=SMTP; action=Other Action. Not proof of data exfiltration.,4
+Other Action,Endpoint Applications,FP DLP 10.4 - Endpoint Applications - Other Action,Forcepoint DLP incident: channel=Endpoint Applications; action=Other Action. Not proof of data exfiltration.,4
+Other Action,Endpoint Email,FP DLP 10.4 - Endpoint Email - Other Action,Forcepoint DLP incident: channel=Endpoint Email; action=Other Action. Not proof of data exfiltration.,4
+Other Action,Endpoint Printing,FP DLP 10.4 - Endpoint Printing - Other Action,Forcepoint DLP incident: channel=Endpoint Printing; action=Other Action. Not proof of data exfiltration.,4
+Other Action,Endpoint Web,FP DLP 10.4 - Endpoint Web - Other Action,Forcepoint DLP incident: channel=Endpoint Web; action=Other Action. Not proof of data exfiltration.,4
+Other Action,Endpoint LAN,FP DLP 10.4 - Endpoint LAN - Other Action,Forcepoint DLP incident: channel=Endpoint LAN; action=Other Action. Not proof of data exfiltration.,4
+Other Action,Other Channel,FP DLP 10.4 - Other Channel - Other Action,Forcepoint DLP incident: channel=Other Channel; action=Other Action. Not proof of data exfiltration.,4
